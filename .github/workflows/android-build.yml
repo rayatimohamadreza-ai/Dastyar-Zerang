@@ -8,6 +8,7 @@ on:
       - '**/*.kts'
       - '**/*.xml'
       - 'gradle/**'
+      - '.github/workflows/**'
       - 'app/**'
       - 'settings.gradle*'
       - 'build.gradle*'
